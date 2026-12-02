@@ -10,6 +10,7 @@ https://dt193g-lab2-2-l3es.onrender.com/books
 
 ## Användning
 | Metod | Ändpunkt | Beskrivning |
+| ----- | -------- | ----------- |
 | GET | /books | Hämta böcker |
 | GET | /books/:id | Hämta en bok |
 | POST | /books | Lägg till en bok |
