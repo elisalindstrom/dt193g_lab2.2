@@ -1,7 +1,7 @@
 import Fastify from 'fastify';
 import 'dotenv/config'; // Ladda .env
-import connect from './db.js';
-import routes from './routes/bookRoutes.js';
+import connect from './db.js'; // Databas
+import routes from './routes/bookRoutes.js'; // Routes
 
 const port = process.env.PORT || 3000;
 
